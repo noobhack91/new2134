@@ -1,0 +1,241 @@
+/* ============================================================
+   Shri Shyam Seva Samiti — Receipt (A5 landscape, print-ready)
+   ============================================================ */
+
+:root {
+  --red: #ed1c24;              /* receipt red */
+  --border: 2.5px solid var(--red);
+  --thin: 1.5px solid var(--red);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: #e8e8e8;
+  font-family: "Hind", "Noto Sans Devanagari", sans-serif;
+  color: var(--red);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* A5 landscape = 210mm x 148mm */
+.receipt {
+  width: 210mm;
+  height: 148mm;
+  margin: 10mm auto;
+  background: #fff;
+  padding: 4mm;
+}
+
+.outer {
+  width: 100%;
+  height: 100%;
+  border: var(--border);
+  display: flex;
+  flex-direction: column;
+}
+
+/* ============ TOP SECTION ============ */
+.top {
+  padding: 2mm 4mm 2mm;
+  border-bottom: var(--border);
+}
+
+.top-row {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr 1fr;
+  align-items: start;
+  gap: 3mm;
+}
+
+.mantra {
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-weight: 600;
+  font-size: 10pt;
+  white-space: nowrap;
+}
+.mantra.left { text-align: left; }
+.mantra.right { text-align: right; }
+
+.slogan {
+  text-align: center;
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-weight: 600;
+  font-size: 10pt;
+  line-height: 1.35;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6mm;
+  margin-top: 1mm;
+}
+
+.deco { height: 18mm; width: auto; }
+.left-deco { transform: scaleX(-1); }
+
+.title {
+  font-family: "Noto Serif Devanagari", "Rozha One", serif;
+  font-weight: 800;
+  font-style: italic;
+  font-size: 30pt;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.address {
+  text-align: center;
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  margin-top: 1mm;
+}
+
+.mobile {
+  text-align: center;
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-weight: 700;
+  font-size: 13pt;
+  letter-spacing: 0.5px;
+  margin-top: 0.5mm;
+}
+
+/* ============ MIDDLE STRIP ============ */
+.middle {
+  padding: 1.5mm 4mm;
+  border-bottom: var(--border);
+  text-align: center;
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-weight: 600;
+}
+.yatra { font-size: 11pt; line-height: 1.4; }
+.email { font-size: 12pt; margin-top: 0.5mm; letter-spacing: 0.3px; }
+
+/* ============ BODY SECTION ============ */
+.body {
+  flex: 1;
+  padding: 3mm 4mm 3mm;
+  display: flex;
+  flex-direction: column;
+  gap: 3mm;
+}
+
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-weight: 600;
+  font-size: 12pt;
+}
+.meta-item { display: flex; align-items: center; gap: 3mm; }
+.meta-label { font-weight: 700; }
+.meta-box {
+  display: inline-block;
+  min-width: 45mm;
+  height: 6.5mm;
+  border: 1.2px dashed var(--red);
+  padding: 0 2mm;
+  line-height: 6.5mm;
+  color: #222;
+  font-family: "Hind", sans-serif;
+  font-weight: 500;
+}
+
+.line-row {
+  display: flex;
+  align-items: baseline;
+  gap: 2mm;
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-weight: 600;
+  font-size: 12.5pt;
+  white-space: nowrap;
+}
+
+.line-row .fill {
+  flex: 1;
+  border-bottom: 2.2px dotted var(--red);
+  min-height: 6.5mm;
+  padding: 0 2mm;
+  color: #222;
+  font-family: "Hind", sans-serif;
+  font-weight: 500;
+  text-align: center;
+}
+
+.blessing {
+  text-align: center;
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-weight: 600;
+  font-size: 12.5pt;
+  margin-top: 1mm;
+}
+
+/* ============ FOOTER ============ */
+.footer-row {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 45mm 55mm 30mm 55mm 35mm;
+  align-items: center;
+  gap: 3mm;
+}
+
+.amount-box {
+  border: var(--thin);
+  height: 18mm;
+  display: flex;
+  align-items: center;
+  padding: 0 3mm;
+  font-weight: 700;
+  color: #000;
+}
+.amount-box .rupee { font-size: 22pt; margin-right: 3mm; }
+.amount-box .amount { font-size: 14pt; }
+
+.bank {
+  font-family: "Hind", sans-serif;
+  color: #000;
+  font-size: 11pt;
+  line-height: 1.45;
+}
+
+.qr img { width: 26mm; height: 26mm; display: block; }
+
+.insta {
+  color: #000;
+  text-align: center;
+  font-family: "Hind", sans-serif;
+  font-size: 11pt;
+  line-height: 1.4;
+}
+.insta .ig { width: 12mm; height: 12mm; display: block; margin: 0 auto 1mm; }
+
+.sign { text-align: center; color: #000; }
+.sign-name {
+  font-family: "Dancing Script", cursive;
+  font-weight: 700;
+  font-size: 20pt;
+  border-bottom: 1.2px solid #000;
+  padding-bottom: 1mm;
+  margin-bottom: 1mm;
+}
+.sign-label {
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: var(--red);
+}
+
+/* ============ PRINT ============ */
+@page {
+  size: A5 landscape;
+  margin: 0;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .receipt { margin: 0; padding: 4mm; box-shadow: none; }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" fill="#ed1c24">
+  <!-- Trishul (trident) -->
+  <g transform="translate(100 8)">
+    <path d="M0 0 L0 55" stroke="#ed1c24" stroke-width="3" fill="none"/>
+    <path d="M-14 12 Q-14 0 0 0 Q14 0 14 12 L14 22 L10 22 L10 14 Q10 6 0 6 Q-10 6 -10 14 L-10 22 L-14 22 Z"/>
+    <path d="M-6 -8 L0 -22 L6 -8 Z"/>
+    <path d="M-16 -2 L-22 -18 L-18 -2 Z"/>
+    <path d="M16 -2 L22 -18 L18 -2 Z"/>
+    <circle cx="0" cy="30" r="3"/>
+  </g>
+  <!-- Snake / decorative curves flanking -->
+  <path d="M100 55 Q60 55 40 70 Q20 85 5 78 Q22 92 45 85 Q70 78 100 78 Z"/>
+  <path d="M100 55 Q140 55 160 70 Q180 85 195 78 Q178 92 155 85 Q130 78 100 78 Z"/>
+  <!-- Small feather/leaf accents -->
+  <path d="M30 82 Q40 92 55 88 L52 96 Q38 100 28 92 Z"/>
+  <path d="M170 82 Q160 92 145 88 L148 96 Q162 100 172 92 Z"/>
+  <!-- Under-line ripples -->
+  <path d="M20 102 Q60 96 100 102 Q140 108 180 102" stroke="#ed1c24" stroke-width="2" fill="none"/>
+  <path d="M25 110 Q60 106 100 110 Q140 114 175 110" stroke="#ed1c24" stroke-width="1.5" fill="none"/>
+</svg>

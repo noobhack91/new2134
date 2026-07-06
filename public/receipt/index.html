@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<title>Shri Shyam Seva Samiti - Receipt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@400;600;700;800&family=Rozha+One&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="receipt">
+  <div class="outer">
+
+    <!-- ============ TOP SECTION ============ -->
+    <section class="top">
+      <div class="top-row">
+        <div class="mantra left">ॐ श्री श्याम देवाय नमो:</div>
+        <div class="slogan">
+          होती है पूरी कामना ऐसा ये द्वार है ।<br />
+          कहते हैं मेरा सांवरा यारों का यार है ॥
+        </div>
+        <div class="mantra right">ॐ श्री हनुमताये नमो:</div>
+      </div>
+
+      <div class="title-row">
+        <img class="deco left-deco" src="assets/images/trishul.svg" alt="" />
+        <h1 class="title">श्री श्याम सेवा समिति (रजि: 169)</h1>
+        <img class="deco right-deco" src="assets/images/trishul.svg" alt="" />
+      </div>
+
+      <div class="address">मुख्यालय : एस एस रियल्लर्स, गुरुद्वारा मार्किट, दुकान नं. 40, मौड़ मण्डी-151509 (पंजाब)</div>
+      <div class="mobile">मोबाईल : 9803500005, 9815373017, 9872251614, 9501286930</div>
+    </section>
+
+    <!-- ============ MIDDLE STRIP ============ -->
+    <section class="middle">
+      <div class="yatra">मौड़ मण्डी से श्री खाटू श्याम जी एदवं श्री सालासर धाम जी की हर महीने मुफ्त* बस यात्रा</div>
+      <div class="email">e-mail: shrishyam169@gmail.com</div>
+    </section>
+
+    <!-- ============ BODY SECTION ============ -->
+    <section class="body">
+      <div class="meta-row">
+        <div class="meta-item">
+          <span class="meta-label">क्रमांक</span>
+          <span class="meta-box">{{receipt_no}}</span>
+        </div>
+        <div class="meta-item right">
+          <span class="meta-label">दिनांक</span>
+          <span class="meta-box">{{date}}</span>
+        </div>
+      </div>
+
+      <div class="line-row">
+        <span class="prefix">श्री मान/श्री मती</span>
+        <span class="fill">{{name}}</span>
+        <span class="suffix">जी से</span>
+      </div>
+
+      <div class="line-row">
+        <span class="prefix">रुपये</span>
+        <span class="fill">{{amount_words}}</span>
+        <span class="suffix">सधन्यवाद सहित प्राप्त किये ।</span>
+      </div>
+
+      <div class="blessing">बाबा श्याम जी की कृपा आप पर बनी रहे, आपका प्यार और सहयोग मिलता रहे ।</div>
+
+      <div class="footer-row">
+        <div class="amount-box">
+          <span class="rupee">₹</span>
+          <span class="amount">{{amount}}</span>
+        </div>
+
+        <div class="bank">
+          <div><b>Our Bank PNB</b></div>
+          <div><b>A/c. 06352151015285</b></div>
+          <div><b>IFSC : PUNB0063510</b></div>
+        </div>
+
+        <div class="qr">
+          <img src="assets/images/qr.svg" alt="QR" />
+        </div>
+
+        <div class="insta">
+          <img class="ig" src="assets/images/instagram.svg" alt="Instagram" />
+          <div class="handle"><b>@shyam_samiti_maur</b></div>
+          <div class="upi"><b>UPI:9803500005m@pnb</b></div>
+        </div>
+
+        <div class="sign">
+          <div class="sign-name">ShyamSeva..</div>
+          <div class="sign-label">हस्ताक्षर</div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+</body>
+</html>
